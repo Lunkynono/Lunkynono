@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hatch-banner-animated.svg" width="100%" alt="Antonio Navarro — Software Engineer. AI, HealthTech and Product."/>
+  <img src="./assets/kameha-banner.svg" width="100%" alt="Antonio Navarro — Goku evades Black Rosé’s ki blade; Black holds the Kamehameha back until it rolls over him."/>
 </div>
 
 <br>
